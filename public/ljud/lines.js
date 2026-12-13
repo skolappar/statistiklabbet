@@ -2,7 +2,7 @@ window.__ROST = {
  "Nivå ett. Jämna ut staplarna tills alla är lika höga. Då har du medelvärdet.": "eb7a7d6eb4",
  "Nivå två. Sortera talen genom att byta plats på två kort. Talet i mitten är medianen.": "f5d7205242",
  "Nivå tre. Tryck på den stapel som hör till det tal som förekommer flest gånger. Det är typvärdet.": "b182545c80",
- "Jämna ut staplarna. Vilket blir medelvärdet?": "d731274d32",
+ "Tryck på en hög stapel och sedan på en låg, så flyttar en kloss. Vilket blir medelvärdet?": "1446d90108",
  "Rätt! Alla staplar är fyra höga. Medelvärdet är 4.": "90d2a05c83",
  "Rätt! Alla staplar är fem höga. Medelvärdet är 5.": "7c97f4c854",
  "Byt plats på korten tills de står i storleksordning. Vilket tal står i mitten?": "da198b3438",

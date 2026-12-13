@@ -8,19 +8,19 @@ window.STAT = {
   UPPGIFTER: [
     /* Nivå 1 – medelvärde genom utjämning. Medelvärdet blir alltid ett heltal. */
     { niva: 1, typ: "medel", varden: [3, 5, 4],
-      fraga: "Jämna ut staplarna. Vilket blir medelvärdet?",
+      fraga: "Tryck på en hög stapel och sedan på en låg, så flyttar en kloss. Vilket blir medelvärdet?",
       forklaring: "Alla staplar är fyra höga. Medelvärdet är 4." },
     { niva: 1, typ: "medel", varden: [2, 4, 6],
-      fraga: "Jämna ut staplarna. Vilket blir medelvärdet?",
+      fraga: "Tryck på en hög stapel och sedan på en låg, så flyttar en kloss. Vilket blir medelvärdet?",
       forklaring: "Alla staplar är fyra höga. Medelvärdet är 4." },
     { niva: 1, typ: "medel", varden: [5, 3, 4, 4],
-      fraga: "Jämna ut staplarna. Vilket blir medelvärdet?",
+      fraga: "Tryck på en hög stapel och sedan på en låg, så flyttar en kloss. Vilket blir medelvärdet?",
       forklaring: "Alla staplar är fyra höga. Medelvärdet är 4." },
     { niva: 1, typ: "medel", varden: [6, 2, 7, 1],
-      fraga: "Jämna ut staplarna. Vilket blir medelvärdet?",
+      fraga: "Tryck på en hög stapel och sedan på en låg, så flyttar en kloss. Vilket blir medelvärdet?",
       forklaring: "Alla staplar är fyra höga. Medelvärdet är 4." },
     { niva: 1, typ: "medel", varden: [3, 7, 5, 6, 4],
-      fraga: "Jämna ut staplarna. Vilket blir medelvärdet?",
+      fraga: "Tryck på en hög stapel och sedan på en låg, så flyttar en kloss. Vilket blir medelvärdet?",
       forklaring: "Alla staplar är fem höga. Medelvärdet är 5." },
 
     /* Nivå 2 – median: sortera korten, mittenkortet är medianen. */
